@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/pwm_teleop/pwm_teleop.egg-info/PKG-INFO
+writing dependency_links to ../../build/pwm_teleop/pwm_teleop.egg-info/dependency_links.txt
+writing entry points to ../../build/pwm_teleop/pwm_teleop.egg-info/entry_points.txt
+writing requirements to ../../build/pwm_teleop/pwm_teleop.egg-info/requires.txt
+writing top-level names to ../../build/pwm_teleop/pwm_teleop.egg-info/top_level.txt
+[2;36m[04/03/26 12:35:00][0m[2;36m [0m[1;31mERROR   [0m listing git files failed - pretending there aren't any                                                                                            ]8;id=701881;file:///usr/lib/python3/dist-packages/setuptools_scm/_file_finders/git.py\[2mgit.py[0m]8;;\[2m:[0m]8;id=321575;file:///usr/lib/python3/dist-packages/setuptools_scm/_file_finders/git.py#24\[2m24[0m]8;;\
+reading manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+writing manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop-0.1.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/pwm_teleop/pwm_teleop.egg-info to /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop-0.1.0-py3.12.egg-info
+running install_scripts
+Installing pwm_teleop_node script to /home/dood/miniplat_ws/install/pwm_teleop/lib/pwm_teleop
+writing list of installed files to '/home/dood/miniplat_ws/build/pwm_teleop/install.log'

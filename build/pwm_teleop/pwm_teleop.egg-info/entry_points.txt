@@ -1,0 +1,2 @@
+[console_scripts]
+pwm_teleop_node = pwm_teleop.pwm_teleop_node:main

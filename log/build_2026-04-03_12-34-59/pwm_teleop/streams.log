@@ -1,0 +1,22 @@
+[0.581s] Invoking command in '/home/dood/miniplat_ws/src/pwm_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dood/miniplat_ws/build/pwm_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pwm_teleop build --build-base /home/dood/miniplat_ws/build/pwm_teleop/build install --record /home/dood/miniplat_ws/build/pwm_teleop/install.log --single-version-externally-managed install_data
+[0.733s] running egg_info
+[0.740s] writing ../../build/pwm_teleop/pwm_teleop.egg-info/PKG-INFO
+[0.740s] writing dependency_links to ../../build/pwm_teleop/pwm_teleop.egg-info/dependency_links.txt
+[0.740s] writing entry points to ../../build/pwm_teleop/pwm_teleop.egg-info/entry_points.txt
+[0.741s] writing requirements to ../../build/pwm_teleop/pwm_teleop.egg-info/requires.txt
+[0.741s] writing top-level names to ../../build/pwm_teleop/pwm_teleop.egg-info/top_level.txt
+[0.780s] [2;36m[04/03/26 12:35:00][0m[2;36m [0m[1;31mERROR   [0m listing git files failed - pretending there aren't any                                                                                            ]8;id=701881;file:///usr/lib/python3/dist-packages/setuptools_scm/_file_finders/git.py\[2mgit.py[0m]8;;\[2m:[0m]8;id=321575;file:///usr/lib/python3/dist-packages/setuptools_scm/_file_finders/git.py#24\[2m24[0m]8;;\
+[0.867s] reading manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+[0.867s] writing manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+[0.868s] running build
+[0.868s] running build_py
+[0.868s] running install
+[0.872s] running install_lib
+[0.880s] running install_data
+[0.880s] running install_egg_info
+[0.888s] removing '/home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop-0.1.0-py3.12.egg-info' (and everything under it)
+[0.888s] Copying ../../build/pwm_teleop/pwm_teleop.egg-info to /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop-0.1.0-py3.12.egg-info
+[0.888s] running install_scripts
+[0.946s] Installing pwm_teleop_node script to /home/dood/miniplat_ws/install/pwm_teleop/lib/pwm_teleop
+[0.946s] writing list of installed files to '/home/dood/miniplat_ws/build/pwm_teleop/install.log'
+[0.983s] Invoked command in '/home/dood/miniplat_ws/src/pwm_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dood/miniplat_ws/build/pwm_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pwm_teleop build --build-base /home/dood/miniplat_ws/build/pwm_teleop/build install --record /home/dood/miniplat_ws/build/pwm_teleop/install.log --single-version-externally-managed install_data

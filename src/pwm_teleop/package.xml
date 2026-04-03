@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>pwm_teleop</name>
+  <version>0.1.0</version>
+  <description>Joystick-to-serial teleop for 4-wheel base</description>
+  <maintainer email="you@example.com">you</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <exec_depend>joy</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
+
+  <!-- ВАЖНО: явный тип сборки -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

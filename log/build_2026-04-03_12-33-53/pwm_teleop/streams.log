@@ -1,0 +1,40 @@
+[0.500s] Invoking command in '/home/dood/miniplat_ws/src/pwm_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dood/miniplat_ws/build/pwm_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pwm_teleop build --build-base /home/dood/miniplat_ws/build/pwm_teleop/build install --record /home/dood/miniplat_ws/build/pwm_teleop/install.log --single-version-externally-managed install_data
+[0.674s] running egg_info
+[0.675s] creating ../../build/pwm_teleop/pwm_teleop.egg-info
+[0.682s] writing ../../build/pwm_teleop/pwm_teleop.egg-info/PKG-INFO
+[0.682s] writing dependency_links to ../../build/pwm_teleop/pwm_teleop.egg-info/dependency_links.txt
+[0.682s] writing entry points to ../../build/pwm_teleop/pwm_teleop.egg-info/entry_points.txt
+[0.682s] writing requirements to ../../build/pwm_teleop/pwm_teleop.egg-info/requires.txt
+[0.682s] writing top-level names to ../../build/pwm_teleop/pwm_teleop.egg-info/top_level.txt
+[0.682s] writing manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+[0.717s] [2;36m[04/03/26 12:33:53][0m[2;36m [0m[1;31mERROR   [0m listing git files failed - pretending there aren't any                                                                                           ]8;id=543528;file:///usr/lib/python3/dist-packages/setuptools_scm/_file_finders/git.py\[2mgit.py[0m]8;;\[2m:[0m]8;id=579792;file:///usr/lib/python3/dist-packages/setuptools_scm/_file_finders/git.py#24\[2m24[0m]8;;\
+[0.794s] reading manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+[0.794s] writing manifest file '../../build/pwm_teleop/pwm_teleop.egg-info/SOURCES.txt'
+[0.795s] running build
+[0.795s] running build_py
+[0.795s] creating /home/dood/miniplat_ws/build/pwm_teleop/build
+[0.795s] creating /home/dood/miniplat_ws/build/pwm_teleop/build/lib
+[0.795s] creating /home/dood/miniplat_ws/build/pwm_teleop/build/lib/pwm_teleop
+[0.795s] copying pwm_teleop/__init__.py -> /home/dood/miniplat_ws/build/pwm_teleop/build/lib/pwm_teleop
+[0.795s] copying pwm_teleop/pwm_teleop_node.py -> /home/dood/miniplat_ws/build/pwm_teleop/build/lib/pwm_teleop
+[0.795s] running install
+[0.798s] running install_lib
+[0.806s] creating /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop
+[0.806s] copying /home/dood/miniplat_ws/build/pwm_teleop/build/lib/pwm_teleop/__init__.py -> /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop
+[0.806s] copying /home/dood/miniplat_ws/build/pwm_teleop/build/lib/pwm_teleop/pwm_teleop_node.py -> /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop
+[0.806s] byte-compiling /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop/__init__.py to __init__.cpython-312.pyc
+[0.806s] byte-compiling /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop/pwm_teleop_node.py to pwm_teleop_node.cpython-312.pyc
+[0.807s] running install_data
+[0.807s] creating /home/dood/miniplat_ws/install/pwm_teleop/share/ament_index
+[0.807s] creating /home/dood/miniplat_ws/install/pwm_teleop/share/ament_index/resource_index
+[0.807s] creating /home/dood/miniplat_ws/install/pwm_teleop/share/ament_index/resource_index/packages
+[0.807s] copying resource/pwm_teleop -> /home/dood/miniplat_ws/install/pwm_teleop/share/ament_index/resource_index/packages
+[0.807s] copying package.xml -> /home/dood/miniplat_ws/install/pwm_teleop/share/pwm_teleop
+[0.807s] creating /home/dood/miniplat_ws/install/pwm_teleop/share/pwm_teleop/launch
+[0.807s] copying pwm_teleop/launch/teleop.launch.py -> /home/dood/miniplat_ws/install/pwm_teleop/share/pwm_teleop/launch
+[0.807s] running install_egg_info
+[0.815s] Copying ../../build/pwm_teleop/pwm_teleop.egg-info to /home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages/pwm_teleop-0.1.0-py3.12.egg-info
+[0.815s] running install_scripts
+[0.867s] Installing pwm_teleop_node script to /home/dood/miniplat_ws/install/pwm_teleop/lib/pwm_teleop
+[0.867s] writing list of installed files to '/home/dood/miniplat_ws/build/pwm_teleop/install.log'
+[0.899s] Invoked command in '/home/dood/miniplat_ws/src/pwm_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dood/miniplat_ws/build/pwm_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dood/miniplat_ws/install/pwm_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pwm_teleop build --build-base /home/dood/miniplat_ws/build/pwm_teleop/build install --record /home/dood/miniplat_ws/build/pwm_teleop/install.log --single-version-externally-managed install_data

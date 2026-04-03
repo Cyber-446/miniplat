@@ -1,0 +1,43 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/dood/miniplat_ws/build/mobile_platform_description
+-- Install configuration: ""
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/config
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/config/controllers.yaml
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/config/mobile_platform.ros2_control.xacro
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/launch
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/launch/view_robot.launch.py
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/mesh
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/mesh/Assemble_base.stl
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/mesh/wheel.stl
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/urdf
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/urdf/mobile_platform.urdf.xacro
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/ament_index/resource_index/package_run_dependencies/mobile_platform_description
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/ament_index/resource_index/parent_prefix_path/mobile_platform_description
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/ament_prefix_path.sh
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/ament_prefix_path.dsv
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/path.sh
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/path.dsv
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.bash
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.sh
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.zsh
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.dsv
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/package.dsv
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/ament_index/resource_index/packages/mobile_platform_description
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/cmake/mobile_platform_descriptionConfig.cmake
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/cmake/mobile_platform_descriptionConfig-version.cmake
+-- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/package.xml

@@ -1,0 +1,6 @@
+source;share/pwm_teleop/hook/pythonpath.ps1
+source;share/pwm_teleop/hook/pythonpath.dsv
+source;share/pwm_teleop/hook/pythonpath.sh
+source;share/pwm_teleop/hook/ament_prefix_path.ps1
+source;share/pwm_teleop/hook/ament_prefix_path.dsv
+source;share/pwm_teleop/hook/ament_prefix_path.sh

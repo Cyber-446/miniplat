@@ -1,0 +1,49 @@
+[0.007s] Invoking command in '/home/dood/miniplat_ws/build/mobile_platform_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/dood/miniplat_ws/src/mobile_platform_description -DCMAKE_INSTALL_PREFIX=/home/dood/miniplat_ws/install/mobile_platform_description
+[0.109s] -- The C compiler identification is GNU 13.3.0
+[0.200s] -- The CXX compiler identification is GNU 13.3.0
+[0.216s] -- Detecting C compiler ABI info
+[0.297s] -- Detecting C compiler ABI info - done
+[0.307s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.307s] -- Detecting C compile features
+[0.308s] -- Detecting C compile features - done
+[0.315s] -- Detecting CXX compiler ABI info
+[0.403s] -- Detecting CXX compiler ABI info - done
+[0.408s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.408s] -- Detecting CXX compile features
+[0.408s] -- Detecting CXX compile features - done
+[0.411s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.534s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.649s] -- Configuring done (0.6s)
+[0.650s] -- Generating done (0.0s)
+[0.650s] -- Build files have been written to: /home/dood/miniplat_ws/build/mobile_platform_description
+[0.655s] Invoked command in '/home/dood/miniplat_ws/build/mobile_platform_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/dood/miniplat_ws/src/mobile_platform_description -DCMAKE_INSTALL_PREFIX=/home/dood/miniplat_ws/install/mobile_platform_description
+[0.655s] Invoking command in '/home/dood/miniplat_ws/build/mobile_platform_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dood/miniplat_ws/build/mobile_platform_description -- -j24 -l24
+[0.693s] Invoked command in '/home/dood/miniplat_ws/build/mobile_platform_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/dood/miniplat_ws/build/mobile_platform_description -- -j24 -l24
+[0.701s] Invoking command in '/home/dood/miniplat_ws/build/mobile_platform_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dood/miniplat_ws/build/mobile_platform_description
+[0.708s] -- Install configuration: ""
+[0.708s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/config
+[0.708s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/config/controllers.yaml
+[0.708s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/config/mobile_platform.ros2_control.xacro
+[0.708s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/launch
+[0.708s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/launch/view_robot.launch.py
+[0.708s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/mesh
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/mesh/Assemble_base.stl
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/mesh/wheel.stl
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/urdf
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/urdf/mobile_platform.urdf.xacro
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/ament_index/resource_index/package_run_dependencies/mobile_platform_description
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/ament_index/resource_index/parent_prefix_path/mobile_platform_description
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/ament_prefix_path.sh
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/ament_prefix_path.dsv
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/path.sh
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/environment/path.dsv
+[0.709s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.bash
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.sh
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.zsh
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/local_setup.dsv
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/package.dsv
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/ament_index/resource_index/packages/mobile_platform_description
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/cmake/mobile_platform_descriptionConfig.cmake
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/cmake/mobile_platform_descriptionConfig-version.cmake
+[0.710s] -- Installing: /home/dood/miniplat_ws/install/mobile_platform_description/share/mobile_platform_description/package.xml
+[0.712s] Invoked command in '/home/dood/miniplat_ws/build/mobile_platform_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/dood/miniplat_ws/build/mobile_platform_description

@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Опорная точка (пол) -->
+  <link name="base_footprint"/>
+
+  <joint name="base_footprint_to_base_link" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 ${base_link_z}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Корпус -->
+  <link name="base_link">
+    <xacro:box_inertia mass="${body_mass}" x="${body_length}" y="${body_width}" z="${body_height}"/>
+    <visual>
+      <origin xyz="${base_mesh_offset_x} ${base_mesh_offset_y} ${base_mesh_offset_z}"
+              rpy="${base_mesh_roll} ${base_mesh_pitch} ${base_mesh_yaw}"/>
+      <geometry><mesh filename="${mesh_dir}/Assemble_base.stl" scale="1 1 1"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><box size="${body_length} ${body_width} ${body_height}"/></geometry>
+    </collision>
+  </link>
+
+  <!-- Пластина (закомментирована, можно раскомментировать если нужна) -->
+  <!--
+  <link name="plate_link">
+    <xacro:box_inertia mass="${plate_mass}" x="${plate_length}" y="${plate_width}" z="${plate_thickness}"/>
+    <visual>
+      <origin xyz="${plate_mesh_offset_x} ${plate_mesh_offset_y} ${plate_mesh_offset_z}"
+              rpy="${plate_mesh_roll} ${plate_mesh_pitch} ${plate_mesh_yaw}"/>
+      <geometry><mesh filename="${mesh_dir}/plate.stl" scale="${plate_mesh_scale} ${plate_mesh_scale} ${plate_mesh_scale}"/></geometry>
+      <material name="plate_color"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><box size="${plate_length} ${plate_width} ${plate_thickness}"/></geometry>
+    </collision>
+  </link>
+  <joint name="base_link_to_plate_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="plate_link"/>
+    <origin xyz="0 0 ${plate_z}" rpy="${plate_rot_x} 0 ${plate_rot_z}"/>
+  </joint>
+  -->
+
+  <!-- Джойнты колёс -->
+  <joint name="front_left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="front_left_wheel_link"/>
+    <origin xyz="${wheel_x}  ${wheel_y} ${wheel_z}" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="front_right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="front_right_wheel_link"/>
+    <origin xyz="${wheel_x} ${-wheel_y} ${wheel_z}" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="rear_left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rear_left_wheel_link"/>
+    <origin xyz="${-wheel_x}  ${wheel_y} ${wheel_z}" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="rear_right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rear_right_wheel_link"/>
+    <origin xyz="${-wheel_x} ${-wheel_y} ${wheel_z}" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+</robot>

@@ -1,9 +1,0 @@
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/uninstall.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/mobile_platform_description_uninstall.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/test.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/edit_cache.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/rebuild_cache.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/list_install_components.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/install.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/install/local.dir
-/home/dood/miniplat_ws/build/mobile_platform_description/CMakeFiles/install/strip.dir

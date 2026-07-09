@@ -1,7 +1,0 @@
-Metadata-Version: 2.1
-Name: pwm-teleop
-Version: 0.1.0
-Summary: Joystick-to-serial teleop for 4-wheel base
-Maintainer: you
-Maintainer-email: you@example.com
-License: MIT

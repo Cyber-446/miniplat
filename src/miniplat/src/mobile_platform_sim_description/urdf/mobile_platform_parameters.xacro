@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Константы -->
+  <xacro:property name="platform_pi" value="3.1415926535897931"/>
+  <xacro:property name="mesh_dir" value="package://mobile_platform_description/mesh"/>
+
+  <!-- Геометрия корпуса -->
+  <xacro:property name="body_length" value="0.405"/>
+  <xacro:property name="body_width"  value="0.240"/>
+  <xacro:property name="body_height" value="0.140"/>
+  <xacro:property name="base_link_z" value="0.115"/>
+
+  <!-- Колёса -->
+  <xacro:property name="wheel_radius" value="0.0425"/>
+  <xacro:property name="wheel_width"  value="0.033"/>
+
+  <!-- База и колея -->
+  <xacro:property name="wheelbase"    value="0.260"/>
+  <xacro:property name="track_width"  value="0.308"/>
+
+  <!-- Массы -->
+  <xacro:property name="body_mass"  value="12.0"/>
+  <xacro:property name="plate_mass" value="0.5"/>
+  <xacro:property name="wheel_mass" value="0.8"/>
+
+  <!-- Позиции колёс относительно base_link -->
+  <xacro:property name="wheel_x" value="${wheelbase / 2.0}"/>
+  <xacro:property name="wheel_y" value="${track_width / 2.0}"/>
+  <xacro:property name="wheel_z" value="${wheel_radius - base_link_z}"/>
+
+  <!-- Визуализация корпуса (со смещением mesh) -->
+  <xacro:property name="base_mesh_roll"  value="${-platform_pi / 2.0}"/>
+  <xacro:property name="base_mesh_pitch" value="0.0"/>
+  <xacro:property name="base_mesh_yaw"   value="${platform_pi / 2.0}"/>
+  <xacro:property name="base_mesh_offset_x" value="0.1974000029731542"/>
+  <xacro:property name="base_mesh_offset_y" value="0.0"/>
+  <xacro:property name="base_mesh_offset_z" value="0.020750001072883616"/>
+
+  <!-- Материалы -->
+  <material name="body_color">
+    <color rgba="0.18 0.18 0.20 1.0"/>
+  </material>
+  <material name="plate_color">
+    <color rgba="0.23 0.23 0.25 1.0"/>
+  </material>
+  <material name="wheel_color">
+    <color rgba="0.08 0.08 0.08 1.0"/>
+  </material>
+  <material name="bracket_color">
+    <color rgba="0.75 0.75 0.78 1.0"/>
+  </material>
+
+  <!-- Параметры пластины -->
+  <xacro:property name="plate_length"      value="0.2506000061035156"/>
+  <xacro:property name="plate_width"       value="0.186"/>
+  <xacro:property name="plate_thickness"   value="0.005"/>
+  <xacro:property name="plate_rot_x"       value="3.14"/>
+  <xacro:property name="plate_rot_z"       value="1.57"/>
+  <xacro:property name="plate_z_offset"    value="-0.011"/>
+  <xacro:property name="plate_y"           value="0.085"/>
+  <xacro:property name="plate_z"           value="${base_mesh_top_z + plate_thickness/2.0 + plate_z_offset}"/>
+  <xacro:property name="plate_mesh_scale"  value="0.001"/>
+  <xacro:property name="plate_mesh_roll"   value="${base_mesh_roll}"/>
+  <xacro:property name="plate_mesh_pitch"  value="${base_mesh_pitch}"/>
+  <xacro:property name="plate_mesh_yaw"    value="${base_mesh_yaw}"/>
+  <xacro:property name="plate_mesh_offset_x" value="0.0"/>
+  <xacro:property name="plate_mesh_offset_y" value="0.005"/>
+  <xacro:property name="plate_mesh_offset_z" value="-0.0075"/>
+  <xacro:property name="base_mesh_top_z"     value="0.09175000339746477"/>
+</robot>

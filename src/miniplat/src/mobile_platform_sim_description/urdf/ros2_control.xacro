@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!--
+    Макрос ros2_control для мобильной платформы.
+    Параметр name – имя экземпляра (используется при вызове).
+  -->
+  <xacro:macro name="mobile_platform_ros2_control" params="name">
+    <ros2_control name="${name}" type="system">
+      <!-- Выбор аппаратного плагина. Для Gazebo Classic использовать gazebo_ros2_control/GazeboSystem -->
+      <hardware>
+        <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+        <!-- Для Ignition: <plugin>ignition_ros2_control/IgnitionSystem</plugin> -->
+      </hardware>
+
+      <!-- Джойнты колёс: каждый поддерживает команду скорости и состояние position/velocity -->
+      <joint name="front_left_wheel_joint">
+        <command_interface name="velocity">
+          <param name="min">-20</param>   <!-- рад/с -->
+          <param name="max">20</param>
+        </command_interface>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="front_right_wheel_joint">
+        <command_interface name="velocity"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rear_left_wheel_joint">
+        <command_interface name="velocity"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="rear_right_wheel_joint">
+        <command_interface name="velocity"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+
+      <!-- Опционально: имитация одометрии (можно добавить датчик odometry) -->
+      <!--
+      <sensor name="odometry_sensor">
+        <state_interface name="orientation"/>
+        <state_interface name="angular_velocity"/>
+      </sensor>
+      -->
+    </ros2_control>
+
+    <!-- Привязка тегов ros2_control к плагину Gazebo (для Gazebo Classic) -->
+    <gazebo>
+      <plugin filename="libgz_ros2_control-system.so"
+        name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(find mobile_platform_sim_description)/config/controllers.yaml</parameters>
+        <robot_param>/robot_description</robot_param>
+      </plugin>
+    </gazebo>
+  </xacro:macro>
+</robot>

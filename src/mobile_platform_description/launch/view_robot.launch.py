@@ -10,6 +10,11 @@ from launch_ros.substitutions import FindPackageShare
 def generate_launch_description():
     use_joint_gui = LaunchConfiguration('use_joint_gui')
     use_rviz = LaunchConfiguration('use_rviz')
+    rviz_config = PathJoinSubstitution([
+        FindPackageShare('mobile_platform_description'),
+        'config',
+        'rviz.rviz',
+    ])
 
     robot_description = Command([
         'xacro ',
@@ -23,7 +28,7 @@ def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument(
             'use_joint_gui',
-            default_value='false',
+            default_value='true',
             description='Run joint_state_publisher_gui if installed',
         ),
         DeclareLaunchArgument(
@@ -47,6 +52,7 @@ def generate_launch_description():
             package='rviz2',
             executable='rviz2',
             output='screen',
+            arguments=['-d', rviz_config],
             condition=IfCondition(use_rviz),
         ),
     ])

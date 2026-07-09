@@ -1,0 +1,8 @@
+<library path="mobile_base_hardware">
+  <class
+    name="mobile_base_hardware/MobileBaseSystem"
+    type="mobile_base_hardware::MobileBaseSystem"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>UART ros2_control hardware interface for a 4-wheel differential platform</description>
+  </class>
+</library>

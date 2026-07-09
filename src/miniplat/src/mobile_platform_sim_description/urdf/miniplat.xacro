@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="mobile_platform" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Подключение всех модулей -->
+  <xacro:include filename="mobile_platform_parameters.xacro"/>
+  <xacro:include filename="inertia_macros.xacro"/>
+  
+  <xacro:include filename="wheels.xacro"/>
+  <xacro:include filename="base.xacro"/>
+  <xacro:include filename="sensors.xacro"/>
+  <xacro:include filename="ros2_control.xacro"/>
+
+  <!-- Вызов макроса ros2_control -->
+  <xacro:mobile_platform_ros2_control name="mobile_platform"/>
+</robot>

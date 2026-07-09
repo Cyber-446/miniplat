@@ -1,0 +1,21 @@
+teleop_twist_joy_node:
+  ros__parameters:
+    require_enable_button: false
+    enable_button: 5
+    enable_turbo_button: 4
+    axis_linear:
+      x: 7
+      y: 6
+    scale_linear:
+      x: 0.12
+      y: 0.12
+    scale_linear_turbo:
+      x: 0.18
+      y: 0.18
+    axis_angular:
+      yaw: 0
+    scale_angular:
+      yaw: 0.0
+    scale_angular_turbo:
+      yaw: 0.0
+    publish_stamped_twist: true

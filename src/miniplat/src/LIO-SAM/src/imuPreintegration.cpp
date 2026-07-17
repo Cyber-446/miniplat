@@ -138,7 +138,7 @@ public:
                 tCur * lidar2Baselink, tf2_ros::fromMsg(odomMsg->header.stamp), odometryFrame);
             tCur = tb;
         }
-        if (publishOdomToBaseTF)
+        if (1)//publishOdomToBaseTF)
         {
             geometry_msgs::msg::TransformStamped ts;
             tf2::convert(tCur, ts);

@@ -1,14 +1,12 @@
-import os
-
-from ament_index_python import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
+from launch.actions import DeclareLaunchArgument, ExecuteProcess, IncludeLaunchDescription, TimerAction
 from launch.conditions import IfCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
-from launch_ros.actions import Node
+from launch_ros.actions import LifecycleNode, LifecycleTransition, Node
 from launch_ros.substitutions import FindPackageShare
 
+from lifecycle_msgs.msg import Transition
 
 def generate_launch_description():
     joy_dev = LaunchConfiguration('joy_dev')
@@ -50,6 +48,47 @@ def generate_launch_description():
         executable='tf_odom_bridge.py',
         output='screen',
     )
+    slam_params = PathJoinSubstitution([
+        FindPackageShare('mobile_platform_bringup'),
+        'config',
+        'slam.yaml'
+    ])
+    slam_toolbox = Node(
+        package='slam_toolbox',
+        executable='async_slam_toolbox_node',
+        name='slam_toolbox',
+        output='screen',
+        parameters=[slam_params]
+    )
+    configure = TimerAction(
+        period=2.0,
+        actions=[
+            ExecuteProcess(
+                cmd=[
+                    'ros2',
+                    'lifecycle',
+                    'set',
+                    '/slam_toolbox',
+                    'configure'
+                ]
+            )
+        ]
+    )
+
+    activate = TimerAction(
+        period=3.0,
+        actions=[
+            ExecuteProcess(
+                cmd=[
+                    'ros2',
+                    'lifecycle',
+                    'set',
+                    '/slam_toolbox',
+                    'activate'
+                ]
+            )
+        ]
+    )
 
     return LaunchDescription([
         DeclareLaunchArgument(
@@ -84,7 +123,7 @@ def generate_launch_description():
             arguments=['0', '0', '0', '0', '0', '0', 'map', 'odom'],
             output='screen',
         ),
-        tf_odom_bridge,
+        #tf_odom_bridge,
         Node(
             package='lio_sam',
             executable='lio_sam_imuPreintegration',
@@ -121,6 +160,9 @@ def generate_launch_description():
             output='screen',
             condition=IfCondition(use_lio_rviz),
         ),
+        # slam_toolbox,
+        # configure,
+        # activate,
         Node(
             package='pointcloud_to_laserscan',
             executable='pointcloud_to_laserscan_node',
@@ -140,6 +182,7 @@ def generate_launch_description():
             }],
             remappings=[
                 ('cloud_in', '/lio_sam/mapping/cloud_registered'),
+                #('cloud_in', '/velodyne_points'),
                 ('scan', '/scan_velodyne'),
             ],
         )

@@ -12,6 +12,7 @@ Panels:
         - /PointCloud22
         - /PointCloud22/Topic1
         - /Polygon2
+        - /Pose1
       Splitter Ratio: 0.35384616255760193
     Tree Height: 780
   - Class: rviz_common/Selection
@@ -51,8 +52,8 @@ Visualization Manager:
     - Alpha: 1
       Autocompute Intensity Bounds: true
       Autocompute Value Bounds:
-        Max Value: 1.274060606956482
-        Min Value: -0.42170995473861694
+        Max Value: 6.403786659240723
+        Min Value: -1.2661250829696655
         Value: true
       Axis: Z
       Channel Name: intensity
@@ -126,24 +127,23 @@ Visualization Manager:
       Tree:
         map:
           odom:
-            base_footprint:
-              base_link:
-                control_box_link:
-                  camera_box_link:
+            base_link:
+              control_box_link:
+                camera_box_link:
+                  {}
+                lidar_link:
+                  velodyne:
                     {}
-                  lidar_link:
-                    velodyne:
-                      {}
-                front_left_wheel_link:
-                  {}
-                front_right_wheel_link:
-                  {}
-                plate_link:
-                  {}
-                rear_left_wheel_link:
-                  {}
-                rear_right_wheel_link:
-                  {}
+              front_left_wheel_link:
+                {}
+              front_right_wheel_link:
+                {}
+              plate_link:
+                {}
+              rear_left_wheel_link:
+                {}
+              rear_right_wheel_link:
+                {}
       Update Interval: 0
       Value: true
     - Alpha: 1
@@ -402,6 +402,26 @@ Visualization Manager:
         Reliability Policy: Reliable
         Value: /FootprintApproach
       Value: true
+    - Alpha: 1
+      Axes Length: 1
+      Axes Radius: 0.10000000149011612
+      Class: rviz_default_plugins/Pose
+      Color: 255; 25; 0
+      Enabled: true
+      Head Length: 0.30000001192092896
+      Head Radius: 0.10000000149011612
+      Name: Pose
+      Shaft Length: 1
+      Shaft Radius: 0.05000000074505806
+      Shape: Arrow
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        Filter size: 10
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /goal_pose
+      Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
@@ -448,16 +468,16 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 2.3510303497314453
+      Distance: 2.344670534133911
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: 0
-        Y: 0
-        Z: 0
+        X: 0.6027033925056458
+        Y: 0.2559594213962555
+        Z: 0.0006117582670412958
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
@@ -466,7 +486,7 @@ Visualization Manager:
       Pitch: 1.5697963237762451
       Target Frame: <Fixed Frame>
       Value: Orbit (rviz)
-      Yaw: 0.07539767771959305
+      Yaw: 3.1785831451416016
     Saved: ~
 Window Geometry:
   Displays:

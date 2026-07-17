@@ -83,6 +83,6 @@ def generate_launch_description():
         control_node,
         joint_state_broadcaster_spawner,
         mecanum_drive_controller_spawner,
-        tf_odom_bridge,
+        #tf_odom_bridge,
         rviz_node,
     ])
